@@ -1,6 +1,6 @@
 # Moses Ngwerume
 
-Software engineer based in Zimbabwe. Five years shipping production frontends, plus the platform and CI/CD work that gets web and mobile releases out the door. Founder of [Adberry](https://github.com/Geek-Squared).
+Software engineer based in Zimbabwe. Five years shipping production frontends, plus the platform and CI/CD work that gets web and mobile releases out the door. Currently at Wyzetalk.
 
 I'm now building market-data and trading systems, with an emphasis on correctness first: sequence checks, reproducible recordings, and numbers I can explain.
 
